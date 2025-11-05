@@ -1,0 +1,145 @@
+* {
+    margin: 0rem;
+    padding: 0rem;
+    /*border-color: #332421;
+    border-style: solid;
+    border-width: 1px;*/
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #721A08;
+    --secondary-color: #332421;
+    --terciary-color: #A07268;
+    --font-color: #756460;
+    --background-color: #f9f9f9;    
+}
+
+ul, li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.emphasis {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--font-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+    button {
+        border: 1px solid transparent; /* Removendo borda padrão */
+        border-radius: 0.5rem; /* Bordas arredondadas */
+        cursor: pointer; /* Indicador de clique */
+        font-size: 1rem; 
+        font-weight: 500;
+        padding: 0.75rem; /* Espaçamento interno */
+        transition: background-color 0.3s ease; /* Transição suave para hover */
+
+        &.primary { /* Estilo para botão primário */
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+
+        &.outline { /* Estilo para botão outline */
+            background-color: transparent;
+            border: 1px solid var(--primary-color);
+            color: var(--primary-color);            
+        }
+        &:hover { /* Efeito hover para todos os botões */
+                background-color: darken(var(--primary-color), 60%);
+                border-color: #756460;
+            }
+    }
+
+    header {
+        border: 1px solid green;
+        display: flex; 
+        align-items: center;
+        justify-content: space-between;        
+        font-size: 1.125rem;
+        font-weight: bold;
+        color: var(--secondary-color);
+
+        nav {
+            border: 1px solid red;
+            font-size: 1.125rem;
+            flex: 1;
+            ul {
+                display: flex;
+                gap: 1.25rem;
+                justify-content: center;
+                cursor: pointer;
+
+                li {
+                    font-weight: 500;
+
+                    &:hover {
+                        color: var(--primary-color);
+                    }
+                }
+            }
+        }
+    }
+
+    #hero {
+        display: grid; /* Usando grid layout */
+        grid-template-columns: repeat(2, 1fr);  /* Duas colunas de largura igual */
+        align-items: flex-start; /* Alinha o conteúdo ao topo */
+        justify-items: flex-end; /* Alinha o conteúdo à direita */
+
+        border: 1px solid blue; /* Apenas para visualização */
+
+        article {
+            display: flex; /* Usando flexbox para o conteúdo do artigo */
+            flex: 1; /* Ocupa todo o espaço disponível */
+            flex-direction: column; /* Alinha os itens em coluna */
+            justify-content: center; /* Centraliza verticalmente */
+            gap: 2rem; /* Espaçamento entre os itens */
+
+            border: 1px solid orange; /* Apenas para visualização */
+
+            >p {
+                font-size: 1.5rem;
+                line-height: 1.8rem;
+            }
+
+            .title {
+                color: var(--secondary-color);
+                font-size: 5.5rem;
+                font-weight: bolder; /* Deixa o texto mais grosso */
+                line-height: 3.5rem;
+            }
+        }
+        .frame {
+            align-items: center;
+            border: 1px solid var(--primary-color);
+            border-radius: 50%; /* Torna o contêiner circular */
+            display: flex; /* Usando flexbox para centralizar a imagem */
+            justify-content: center; /* Centraliza horizontalmente */
+            width: 340px; /* Define a largura do contêiner */
+            height: 340px; /* Define a altura do contêiner */
+
+            img {
+                width: 80%; /* Ajusta a largura da imagem para 80% do contêiner */
+                aspect-ratio: 1/1; /* Mantém a proporção da imagem */
+                object-fit: cover; /* Cobre todo o contêiner, cortando se necessário */
+                border-radius: 50%; /* Torna a imagem circular */                
+            }
+        }
+    }
+    
+}
